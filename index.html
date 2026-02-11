@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For My Alesya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #3a1c71, #ff4e8d);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 50px 35px;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    max-width: 500px;
+    animation: fadeIn 2s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .nickname {
+    font-size: 20px;
+    margin-bottom: 25px;
+    opacity: 0.9;
+  }
+
+  p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+
+  .heart {
+    font-size: 45px;
+    animation: pulse 1.5s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+  }
+
+  button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4e8d;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  button:hover {
+    background: #ffe3ec;
+    transform: scale(1.05);
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="heart">❤️</div>
+  <h1>Happy Valentine's Day, Alesya</h1>
+  <div class="nickname">My Bulochka</div>
+
+  <p>
+    Even though there are miles between us,  
+    my heart has never felt closer to anyone.  
+    You are the warmth in my cold days,  
+    the calm in my chaos,  
+    and the love I never knew I needed.
+  </p>
+
+  <p>
+    One day we won’t celebrate through screens.  
+    One day I will hold you instead of missing you.  
+    And until that day comes,  
+    I choose you. Every single time.
+  </p>
+
+  <button onclick="showLove()">Open My Heart 💌</button>
+</div>
+
+<script>
+  function showLove() {
+    alert("I love you endlessly, my Bulochka. Forever yours ❤️");
+  }
+</script>
+
+</body>
+</html>
